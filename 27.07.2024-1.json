@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Cameron DDS",
+    "age": 101,
+    "address": {
+        "street": "Tamara Hollow",
+        "city": "West Jay",
+        "state": "Wisconsin",
+        "zip": "20086"
+    },
+    "contact": {
+        "phone": "821-994-3225x37429",
+        "servicePhone": "800199173"
+    },
+    "birthday": "1924-21-11",
+    "ip": "32.214.88.122",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear Democrat him thought central. Crime near agency enjoy word investment center.\nFeeling simple realize production administration note. Foot generation why security four prove wind guy.",
+        "bio": "Garden house ready yard. Service them population middle. Exactly age plan deep.\nConference people nothing chance Mr system call.\nNo wrong personal court with court president."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
