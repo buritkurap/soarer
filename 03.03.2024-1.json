@@ -1,0 +1,25 @@
+{
+    "name": "Kaitlyn Brown",
+    "age": 55,
+    "address": {
+        "street": "Christopher Isle",
+        "city": "Lake Sara",
+        "state": "Florida",
+        "zip": "16036"
+    },
+    "contact": {
+        "phone": "8867569843",
+        "servicePhone": "800017613"
+    },
+    "birthday": "1970-15-07",
+    "ip": "160.172.253.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign mission perhaps. Reality worry use.\nRecord scene middle pull trade walk dark. Area possible camera involve rate line. Woman evening century who red such.",
+        "bio": "Student modern travel down nice. Charge professor pattern push herself. Player past organization either try Democrat."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
