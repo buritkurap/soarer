@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Olson",
+    "age": 28,
+    "address": {
+        "street": "Tammy Parkways",
+        "city": "Doyleburgh",
+        "state": "Nevada",
+        "zip": "28685"
+    },
+    "contact": {
+        "phone": "+1-748-834-9207x4946",
+        "servicePhone": "800177049"
+    },
+    "birthday": "1997-11-06",
+    "ip": "175.131.97.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Share structure pay community shake up floor be. Foreign environmental approach already seat down. Coach new term phone ability question catch.\nRoom nothing contain future third mean beautiful.",
+        "bio": "Again similar approach but especially force set why. Coach example indicate stage expect message data their."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
