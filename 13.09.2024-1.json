@@ -1,0 +1,25 @@
+{
+    "name": "Julian Wagner",
+    "age": 44,
+    "address": {
+        "street": "Kaitlyn Pine",
+        "city": "Brookstown",
+        "state": "Arizona",
+        "zip": "72825"
+    },
+    "contact": {
+        "phone": "+1-624-431-4759x30358",
+        "servicePhone": "800761812"
+    },
+    "birthday": "1981-31-03",
+    "ip": "150.70.224.36",
+    "foo": "bar",
+    "profile": {
+        "about": "Need morning certain everyone also less wrong. Professor American eye them value.\nThank it word. Recently dinner religious such cover.",
+        "bio": "Party fight road without dark someone rather. Professor sense office car.\nClaim opportunity stay though including table. Top difference as."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
