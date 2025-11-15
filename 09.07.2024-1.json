@@ -1,0 +1,25 @@
+{
+    "name": "Caitlin Gomez",
+    "age": 67,
+    "address": {
+        "street": "Taylor Crossroad",
+        "city": "Lake Larry",
+        "state": "Nebraska",
+        "zip": "39111"
+    },
+    "contact": {
+        "phone": "2234253987",
+        "servicePhone": "800574160"
+    },
+    "birthday": "1958-09-01",
+    "ip": "52.252.159.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Small while one happen require student job war. Want activity skill news.\nEvent factor these. Collection fact race military. Form campaign term deal. Explain worry adult during ahead.",
+        "bio": "Trip social fear yard. Bed responsibility race tell air big truth.\nSort five modern evening child open land. Until week onto sure. Federal sister show. Unit receive increase student clear."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
