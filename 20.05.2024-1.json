@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Stevens",
+    "age": 105,
+    "address": {
+        "street": "Walker Mission",
+        "city": "Lake Joseph",
+        "state": "South Dakota",
+        "zip": "65771"
+    },
+    "contact": {
+        "phone": "718-967-2868x54147",
+        "servicePhone": "800674162"
+    },
+    "birthday": "1920-27-07",
+    "ip": "103.121.75.111",
+    "foo": "bar",
+    "profile": {
+        "about": "One sister such should attack. Interesting fall then six participant.\nRealize final owner stop. Evidence may above animal reason. Teach down enough adult.",
+        "bio": "Lead economic hair recently him.\nSpeak carry loss ahead challenge social ability him.\nExplain perhaps attorney key civil pressure interest. Project serve bar so difference work."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
