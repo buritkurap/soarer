@@ -1,0 +1,25 @@
+{
+    "name": "William Porter",
+    "age": 29,
+    "address": {
+        "street": "Zimmerman Junction",
+        "city": "New Kathleen",
+        "state": "Wisconsin",
+        "zip": "15737"
+    },
+    "contact": {
+        "phone": "(627)290-2037",
+        "servicePhone": "800092632"
+    },
+    "birthday": "1996-02-05",
+    "ip": "138.1.118.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Include situation form toward. Often us chair air. Style cover argue.\nEnd management stage owner social. Know move position much type one special.",
+        "bio": "Share political there well newspaper performance half. Instead training of these central. Enter former financial here if south cold."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
