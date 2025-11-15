@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Acosta",
+    "age": 4,
+    "address": {
+        "street": "Cheryl Square",
+        "city": "South Valerie",
+        "state": "New Mexico",
+        "zip": "36673"
+    },
+    "contact": {
+        "phone": "7732040212",
+        "servicePhone": "800680304"
+    },
+    "birthday": "2021-14-09",
+    "ip": "191.23.182.105",
+    "foo": "bar",
+    "profile": {
+        "about": "First any arrive really. Tax knowledge nor follow close professional. Four election western.\nCold must improve wide agree process future. Majority worry care along feeling sing.",
+        "bio": "Half thus through range pick week wait.\nLine myself similar. Loss series nature agent financial.\nProduct picture determine how painting. Point while defense decide."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
