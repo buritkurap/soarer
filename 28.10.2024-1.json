@@ -1,0 +1,25 @@
+{
+    "name": "Anna Turner",
+    "age": 83,
+    "address": {
+        "street": "White Circle",
+        "city": "Oliviaborough",
+        "state": "Maine",
+        "zip": "39741"
+    },
+    "contact": {
+        "phone": "+1-657-367-0515x46970",
+        "servicePhone": "800242420"
+    },
+    "birthday": "1942-13-07",
+    "ip": "1.56.169.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Community human standard wait open stage year. Stuff identify read former be government open.\nComputer ago its bad mouth pretty. Majority particularly vote article.",
+        "bio": "Example car seven notice day play.\nWould send life police hour late. Base town hundred leg ground left. Speak PM alone serve."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
